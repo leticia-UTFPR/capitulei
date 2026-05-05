@@ -5,9 +5,9 @@ import heroBanner from "../assets/images/hero-banner.png";
 import heroBg from "../assets/images/hero-bg.jpg";
 import sectionBg from "../assets/images/section-bg.jpg";
 
-import BookCard from "../components/BookCard";
-import SearchForm from "../components/SearchForm";
-import { BooksContext } from "../contexts/BooksContext";
+import BookCard from "../BookCard";
+import SearchForm from "../SearchForm";
+import { BooksContext } from "../../contexts/BooksContext";
 
 function Home() {
 

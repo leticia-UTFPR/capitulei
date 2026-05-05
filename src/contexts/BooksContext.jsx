@@ -1,6 +1,6 @@
 import { createContext, useReducer } from "react";
-import { booksReducer, initialState } from "../reducers/booksReducer";
-import { searchBooks } from "../services/googleBooks";
+import { booksReducer, initialState } from "../components/reducers/booksReducer";
+import { searchBooks } from "../components/services/googleBooks";
 
 // eslint-disable-next-line react-refresh/only-export-components
 export const BooksContext = createContext();
