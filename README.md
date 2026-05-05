@@ -6,78 +6,48 @@ O **Capitulei** é uma aplicação web desenvolvida em React que permite buscar 
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-🔎 **Busca de livros em tempo real**
+**Busca de livros em tempo real**
 
 * Integração com a API do Google Books
 * Resultados filtrados e ordenados por relevância
 
-📚 **Exibição dinâmica de resultados**
+**Exibição dinâmica de resultados**
 
 * Título, autor e capa dos livros
 * Layout responsivo baseado em template moderno
 
-❤️ **Sistema de favoritos**
+**Sistema de favoritos**
 
 * Adicione livros à sua lista
 * Evita duplicações automaticamente
 
-⚡ **Feedback de carregamento**
+**Feedback de carregamento**
 
 * Botão com estado "Buscando..."
 * Tratamento de erros de busca
 
-🎯 **Validação de formulário**
+**Validação de formulário**
 
 * Utilizando React Hook Form
 * Feedback visual direto no input
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
-* ⚛️ React
-* 🧠 useReducer (gerenciamento de estado)
-* 📦 Context API
-* 📋 React Hook Form
-* 🌐 Google Books API
-* 🎨 CSS puro
-* 🔥 Vite
-
----
-
-## 🧱 Estrutura do projeto
-
-```
-src/
-│
-├── components/
-│   ├── BookCard.jsx
-│   └── SearchForm.jsx
-│
-├── contexts/
-│   └── BooksContext.jsx
-│
-├── reducers/
-│   └── booksReducer.js
-│
-├── services/
-│   └── googleBooks.js
-│
-├── pages/
-│   └── Home.jsx
-│
-├── assets/
-│   └── images/
-│
-└── styles/
-    └── global.css
-```
+* React
+* useReducer (gerenciamento de estado)
+* Context API
+* React Hook Form
+* Google Books API
+* CSS puro
+* Vite
 
 ---
 
-## 🚀 Como executar o projeto
+## Como executar o projeto
 
 ```bash
 # Clone o repositório
@@ -95,26 +65,9 @@ npm run dev
 
 ---
 
-## 🔐 Configuração da API
+## Preview
 
-Este projeto utiliza a **Google Books API**.
-
-1. Crie uma chave em:
-   https://console.cloud.google.com/
-
-2. Substitua no arquivo:
-
-```
-src/services/googleBooks.js
-```
-
-```js
-const API_KEY = "SUA_API_KEY_AQUI";
-```
-
----
-
-## 📸 Preview
+🔗 Acesse a aplicação: https://capitulei-sooty.vercel.app/
 
 > Interface moderna com foco em experiência do usuário
 
@@ -124,7 +77,7 @@ const API_KEY = "SUA_API_KEY_AQUI";
 
 ---
 
-## 🎯 Objetivo acadêmico
+## Objetivo acadêmico
 
 Este projeto foi desenvolvido como parte da disciplina de **Programação Fullstack**, com foco em:
 
@@ -135,13 +88,13 @@ Este projeto foi desenvolvido como parte da disciplina de **Programação Fullst
 
 ---
 
-## 👩‍💻 Autora
+## Autora
 
 **Letícia Marchioni dos Santos**
 
 ---
 
-## 💡 Possíveis melhorias futuras
+## Possíveis melhorias futuras
 
 * Persistência de favoritos (localStorage)
 * Paginação ou infinite scroll
@@ -151,7 +104,7 @@ Este projeto foi desenvolvido como parte da disciplina de **Programação Fullst
 
 ---
 
-## ⭐ Considerações finais
+## Considerações finais
 
 O **Capitulei** vai além de uma simples busca de livros:
 é uma experiência de exploração literária construída com tecnologia moderna e foco no usuário.
