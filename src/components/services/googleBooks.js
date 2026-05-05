@@ -1,4 +1,4 @@
-const API_KEY = import.meta.env.VITE_API_KEY;
+const API_KEY = "AIzaSyDjKU0jx8iKo-tF11zFBM8ltUgHiogb8W4";
 
 export async function searchBooks(query) {
   try {
